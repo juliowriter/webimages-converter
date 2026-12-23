@@ -1,0 +1,57 @@
+/* css for contacts - list */
+
+#app-contacts .card-header .dropdown-menu {
+    max-height: 50vh !important;
+    overflow-y: auto !important;
+}
+
+#app-contacts .card {
+    margin-bottom: 0;
+}
+
+#app-contacts .card.card-all-information {
+    box-shadow: none;
+    background-color: transparent;
+}
+
+#app-contacts .card-body .label-title {
+    font-weight: 500;
+    color: #333333;
+}
+
+#app-contacts .card-body,
+#app-contacts .card-footer {
+    padding: 0 !important;
+}
+
+@media (max-width: 1300px) {
+    #app-contacts .card-body .label-name {
+        font-weight: 600;
+        color: #808080;
+        font-size: 0.9rem;
+        margin-bottom: 1rem;
+    }
+}
+
+@media (max-width: 1200px) {
+    #app-contacts .card.card-all-information .card-body,
+    #app-contacts .card.card-all-information .card-footer {
+        display: flex;
+        flex-direction: column;
+        gap: 0.35rem;
+    }
+
+    #app-contacts h2.label-title {
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .card-info-actions .label-title {
+        display: none;
+    }
+
+    .card-info-actions div {
+        margin-top: 1rem;
+    }
+}
