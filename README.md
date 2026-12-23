@@ -44,8 +44,6 @@
 - English, Brazilian Portuguese and Spanish, dark and light themes
 - Optional bot protection with Cloudflare Turnstile
 
-![The image editor](.github/screenshots/editor.webp)
-
 ## How it works
 
 ```
